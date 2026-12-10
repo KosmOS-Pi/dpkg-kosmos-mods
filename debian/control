@@ -1,7 +1,8 @@
 Source: kosmos-mods
 Section: metapackages
 Priority: Optional
-Maintainer: Matteo Piscitelli <matteo@matteopiscitelli.it>
+Maintainer: KosmOS Packaging Team <packages@kosmos-pi.org>
+Uploaders: Matteo Piscitelli <matteo@kosmos-pi.org>
 Standards-Version: 4.6.2
 Build-Depends: debhelper-compat (= 13)
 
